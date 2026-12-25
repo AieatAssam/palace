@@ -53,7 +53,7 @@ function useMaterials() {
       tray: new THREE.MeshPhysicalMaterial({ map: walnut.map, roughness: 0.42, clearcoat: 0.6, clearcoatRoughness: 0.16, envMapIntensity: 0.55 }),
       // Under glass: walnut seen through a clear lacquer, deep and glossy.
       back: new THREE.MeshPhysicalMaterial({ color: '#7a5038', map: walnut.map, roughness: 0.4, clearcoat: 1, clearcoatRoughness: 0.04, envMapIntensity: 0.9 }),
-      face: new THREE.MeshPhysicalMaterial({ map: pearl.map, roughness: 0.28, iridescence: 0.6, iridescenceThicknessMap: pearl.thickness, iridescenceThicknessRange: [180, 520], clearcoat: 0.6, envMapIntensity: 0.9, emissive: '#000000' }),
+      face: new THREE.MeshPhysicalMaterial({ map: pearl.map, roughness: 0.28, iridescence: 0.6, iridescenceThicknessMap: pearl.thickness, iridescenceThicknessMinimum: 180, iridescenceThicknessMaximum: 520, clearcoat: 0.6, envMapIntensity: 0.9, emissive: '#000000' }),
       bezel: new THREE.MeshPhysicalMaterial({ color: '#d4ae6a', metalness: 1, roughness: 0.2, clearcoat: 1, clearcoatRoughness: 0.06, envMapIntensity: 1.3 }),
       gilt: new THREE.MeshPhysicalMaterial({ color: '#c39a4a', metalness: 1, roughness: 0.3, envMapIntensity: 1 }),
       well: new THREE.MeshStandardMaterial({ color: '#160d08', roughness: 0.9 }),
